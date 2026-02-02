@@ -1,0 +1,38 @@
+<p><qr-code value="{{showQrCode}}" size="{{QrCodeWidth}}" errorCorrectionLevel="M" /></p>
+<div class="mb-3">
+  <label for="url" class="form-label">Email address</label>
+  <input type="url" class="form-control" id="=url" placeholder="" [(ngModel)] = "showQrCode">
+</div>
+<div class="mb-3">
+  <label for="size" class="form-label">"Width</label>
+  <input type="size" class="form-control" id="=size" placeholder="" [(ngModel)] = "QrCodeWidth">
+</div>
+<input
+  type="text"
+  class="form-control"
+  name="citizenId"
+  [(ngModel)]="citizenId"
+  mask="0-0000-00000-00-0"
+  [dropSpecialCharacters]="true"
+  [showMaskTyped]="true"
+  inputmode="numeric"
+  placeholder="เลขบัตรประชาชน"
+/>
+
+<p>ค่าที่ได้: {{ citizenId }}</p>
+
+
+<input
+  type="text"
+  [(ngModel)]="citizenId"
+  mask="0-0000-00000-00-0"
+  [dropSpecialCharacters]="true"
+  placeholder="เลขบัตรประชาชน"
+/>
+
+<p>ค่าที่ได้: {{ citizenId }}</p>
+
+<div>{{company | titlecase}}</div>
+<div>{{amount | currency }}</div>
+<div>{{purchasedOn | date}}</div>
+<div>{{sampieContent | truncate: 20}}</div>
